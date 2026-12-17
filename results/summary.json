@@ -1,0 +1,30 @@
+{
+  "EBLN1 region": {
+    "best_frame": "-2",
+    "score": 634.0,
+    "null_mean": 49.4,
+    "null_max": 78.0,
+    "p_value": 3.8499980777864737e-66,
+    "identity_pct": 42.1,
+    "query_span": [
+      28,
+      349
+    ],
+    "query_coverage_pct": 87.0,
+    "chromosome_position": "chr10:22,208,940-22,209,893"
+  },
+  "Control region": {
+    "best_frame": "-3",
+    "score": 50.0,
+    "null_mean": 49.5,
+    "null_max": 66.0,
+    "p_value": 0.3802088965725022,
+    "identity_pct": 28.6,
+    "query_span": [
+      308,
+      342
+    ],
+    "query_coverage_pct": 9.5,
+    "chromosome_position": "chr10:60,014,299-60,014,409"
+  }
+}

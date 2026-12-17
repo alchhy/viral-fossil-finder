@@ -1,0 +1,27 @@
+Top row ('target' in Biopython's layout): bornavirus nucleoprotein, numbered from 0.
+Bottom row: human chromosome 10 DNA translated in frame -2.
+| identical   . different   - gap
+
+target           27 KLPGKFLQYTVGGSDPHPGIGHEKDIRQNAVALLDQSRRDMFHTVTPSLVFLCLLIPGLH
+                  0 .|.||..||......|.||||..|.|.......||...|..|..|||||||||....|||
+query          6040 ELSGKSRQYPADALEPQPGIGDVKVIEKATKSMLDPAQRSHFYLVTPSLVFLCFIFDGLH
+
+target           87 AAFVHGGVPRESYLSTPVTRGEQTVVKTAKFYGEKTTQRDLTELEISSIFSHCCSLLIGV
+                 60 .|....||...|.........|.......||.....|---.|.||.|||..|||.-|||.
+query          6100 KALLSVGVSKRSNIVIGNENKETGTLYASKFEDVLPT---FTALEMSSILRHCCD-LIGI
+
+target          147 VIGSSSKIKAGAEQIKKRFKTMMAALNRPSHGETATLLQMFNPHEAIDWINGQPWVGSFV
+                120 ..|||..|.....|....||.||....||.|.|.|.||...|...||||||..||||...
+query          6156 AAGSSDPICTNSLQVQRQFKAMMISIGRPLHSESADLLISYNAGPAIDWINSRPWVGGLM
+
+target          207 LSLLTTDFESPGKEFMDQIKLVASYAQMTTYTTIKEYLAECMDATLTIPVVAYEIRDFLE
+                180 ...|...||||..|..||.|.|||.|||.||.|....|..|.|.....|.|..||..|..
+query          6216 FTFLFGEFESPACELLDQVKVVASKAQMMTYYTVRMFLDQCVDGSTALPAVVLEIPVFEQ
+
+target          267 VSAKLKEDHADLFPFLGAIRHPDAIKLAPRSFPNLASAAFYWSKKENPTMAGYRASTIQP
+                240 .....|....|.|.|.|..|||....|.|..|||||.||.||.|..|.|..|..|..|.|
+query          6276 KKPLAKKVLGDFFEFGGVLRHPVIGVLSPQMFPNLATAANYWAKRRNSTFSGFEALDIIP
+
+target          327 GASVKETQLARYRRREISRGED  349
+                300 |.......|.......||||.|  322
+query          6336 GSTITFPVLQMASAQKISRGSD 6358
